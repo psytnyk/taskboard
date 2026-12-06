@@ -1,0 +1,30 @@
+{
+  "name": "taskboard",
+  "version": "1.0.0",
+  "description": "Trello-style task manager built with React",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psytnyk/taskboard.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/psytnyk/taskboard/issues"
+  },
+  "homepage": "https://github.com/psytnyk/taskboard#readme",
+  "dependencies": {
+    "@hello-pangea/dnd": "^16.6.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  }
+}
